@@ -13,7 +13,7 @@ public class Example {
     }
 
     [Initial][StateFrom("state machine name")]
-    public class FirstState{ 
+    public class FirstState : State{ 
     }
 }
 ```
