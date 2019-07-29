@@ -17,9 +17,9 @@ public class Example {
 }
 ```
 ## Constructor
-public Engine(
-    string     *Name*, 
-    Object     *Owner*
+public __Engine__(
+    __string__     *Name*, 
+    __Object__     *Owner*
 );
 
 #### Parameters
@@ -29,7 +29,7 @@ public Engine(
 Initialize an instance of the state machine marked on this class.
 
 ## Public Methods
-public void Run();
+public __void__ _Run_();
 
 #### Description
 Steps forward the state machine state.
