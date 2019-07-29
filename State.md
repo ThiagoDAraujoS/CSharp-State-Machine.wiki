@@ -1,4 +1,3 @@
-# State
 ## Description
 Abstract Class that defines a generic State to be run my the [Engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).
 
