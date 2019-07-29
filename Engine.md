@@ -1,4 +1,3 @@
-# Engine
 ## Description
 Core object that represents the state machine instance.
 ```
