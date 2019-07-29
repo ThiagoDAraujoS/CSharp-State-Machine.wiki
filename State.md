@@ -4,9 +4,9 @@ Abstract Class that defines a generic State to be run my the [Engine](https://gi
 
 Each state has to be a nested inside the class holding its state machine's engine.
 
-All states are required to be decorated with _[StateFrom("State Machine Name")]_ attribute.
+All states are required to be decorated with [StateFrom("State Machine Name")] attribute.
 
-Every state machine has to have one state decorated with [Initial] attribute.
+Every state machine must have one state decorated with the [Initial] attribute.
 
 ```
 public class Example {
@@ -40,7 +40,5 @@ public class Example {
         //Happens every time the state is unloaded.
         public override End(){ }
     }
-
-
 }
 ```
