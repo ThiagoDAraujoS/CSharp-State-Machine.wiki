@@ -41,3 +41,23 @@ public class Example {
     }
 }
 ```
+## Fields
+public __Object__ _m_;
+Reference to the main object holding this state machine.
+
+## Public virtual Methods
+public override __void__ _Awake_();
+#### Description
+This method is called by the engine as it's initialized for the first time.
+___
+public override __void__ _Start_();
+#### Description
+This method is called by the engine when it loads this state as the current running state.
+___
+public override __void__ _Update_();
+#### Description
+This method is called by the engine if this state is the currently running one when its engine.run() is called.
+___
+public override __void__ _End_();
+#### Description
+This method is called by the engine when it unloads this state as the current running state.
