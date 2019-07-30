@@ -1,4 +1,3 @@
-## Description
 Abstract Class that defines a generic State to be run by the [Engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).
 
 Each state has to be a nested inside the class holding its state machine's engine.
