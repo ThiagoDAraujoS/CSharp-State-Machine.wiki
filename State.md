@@ -1,5 +1,5 @@
 ## Description
-Abstract Class that defines a generic State to be run my the [Engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).
+Abstract Class that defines a generic State to be run by the [Engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).
 
 Each state has to be a nested inside the class holding its state machine's engine.
 
@@ -21,7 +21,7 @@ public class Example {
     [Initial][StateFrom("state machine name")]
     public class FirstState : State{
         
-        //reference do the external *Reference* object having this state machine
+        //reference to the external *Reference* object having this state machine
         Example reference;
 
         //Happens once when the state machine is initialized
@@ -33,7 +33,7 @@ public class Example {
         //Happens every time this state is loaded as current state
         public override Start(){ }
 
-        //Happens every time Engine.Run() is called
+        //Happens every time Engine.Run() is called and its the current state
         public override Update(){ }
 
         //Happens every time the state is unloaded.
@@ -43,6 +43,7 @@ public class Example {
 ```
 ## Fields
 public __Object__ _m_;
+
 Reference to the main object holding this state machine.
 
 ## Public virtual Methods
