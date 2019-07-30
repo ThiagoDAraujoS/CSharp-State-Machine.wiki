@@ -61,3 +61,19 @@ ___
 public override __void__ _End_();
 #### Description
 This method is called by the engine when it unloads this state as the current running state.
+
+## Decorators
+[_StateFrom_(__String__ _name_)]
+#### Description
+The _StateFrom_ decorator binds the nested __State__ class as part of a state machine of name _"name"_.  
+This decorator can only target state machines declared on the outer class or a parent of it, effectively enhancing its inherited state machine with new states.
+#### Parameters
+- _name_ is the unique name Id for the state machine system bound to this state.
+___
+[_Initial_]
+#### Description
+Sets the decorated state as the first state loaded in the state machine, 
+___
+[_Override_]
+#### Description
+Overrides a state previously declared on a parent state machine.
