@@ -1,10 +1,10 @@
 Abstract Class that defines a generic State to be run by the [Engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).
 
-Each state has to be a nested inside the class holding its state machine's engine.
+Each state has to be a nested inside the class holding its state machine's [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).
 
-All states are required to be decorated with [StateFrom("State Machine Name")] attribute.
+All states are required to be decorated with [[StateFrom](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/State#state-from-name)("State Machine Name")] attribute.
 
-Every state machine must have one state decorated with the [Initial] attribute.
+Every state machine must have one state decorated with the [[Initial](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/State#initial-state)] attribute.
 
 ```
 public class Example {
@@ -44,28 +44,28 @@ public class Example {
 ### Owner's reference  
 public __Object__ _m_;
 
-Reference to the main object holding this state machine.
+Reference to the object holding this state machine.
 
 ## Public virtual Methods
 ### Awake
 public override __void__ _Awake_();
 
-This method is called by the engine as it's initialized for the first time.
+This method is called by the [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine) as it's initialized for the first time.
 
 ### Start
 public override __void__ _Start_();
 
-This method is called by the engine when it loads this state as the current running state.
+This method is called by the [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine) when it loads this state as the current running state.
 
 ### Update
 public override __void__ _Update_();
 
-This method is called by the engine if this state is the currently running one when its engine.run() is called.
+This method is called by the [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine) if this state is the currently running one when its [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).run() is called.
 
 ### End
 public override __void__ _End_();
 
-This method is called by the engine when it unloads this state as the current running state.
+This method is called by the [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine) when it unloads this state as the current running state.
 
 ## Decorators
 ### State From _Name_
