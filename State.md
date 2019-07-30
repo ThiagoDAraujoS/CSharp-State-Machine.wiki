@@ -42,7 +42,7 @@ public class Example {
 }
 ```
 ## Fields
-### Target's reference  
+### Owner's reference  
 public __Object__ _m_;
 
 Reference to the main object holding this state machine.
