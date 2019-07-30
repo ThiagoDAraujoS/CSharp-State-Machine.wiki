@@ -1,4 +1,3 @@
-## Description
 Core object that represents the state machine instance.
 ```
 public class Example {
