@@ -1,6 +1,6 @@
 States are Abstract Classes that define a generic State to be run by the [Engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).  
 Each state has to be nested inside the class holding its state machine's [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).  
-All states are required to be decorated with [[StateFrom](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/State#state-from-name)("State Machine Name")] attribute.  
+All states are required to be decorated with the [[StateFrom](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/State#state-from-name)("State Machine Name")] attribute.  
 Every state machine must have one state decorated with the [[Initial](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/State#initial-state)] attribute.
 
 ```
@@ -43,7 +43,7 @@ public __Object__ _m_;
 
 Reference to the object holding this state machine.
 
-## Public virtual Methods
+## Public Virtual Methods
 ### Awake
 public override __void__ _Awake_();
 
@@ -57,7 +57,7 @@ This method is called by the [engine](https://github.com/ThiagoDAraujoS/CSharp-S
 ### Update
 public override __void__ _Update_();
 
-This method is called by the [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine) if this state is the currently running one when its [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).run() is called.
+This method is called by the [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine) if this state is the current running one when its [engine](https://github.com/ThiagoDAraujoS/CSharp-State-Machine/wiki/Engine).run() is called.
 
 ### End
 public override __void__ _End_();
@@ -78,7 +78,7 @@ __Parameters__
 ### Initial State
 [_Initial_]
 
-Sets the decorated state as the first state loaded in the state machine, 
+Sets the decorated state as the first state loaded in the state machine. 
 
 ### Override State
 [_Override_]
